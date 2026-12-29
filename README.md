@@ -1,4 +1,4 @@
-# Dr Muhammad Tariq Sadiq
+﻿# Dr Muhammad Tariq Sadiq
 
 **Lecturer, School of Computer Science and Electronic Engineering, University of Essex**
 PhD · CEng · FHEA · SMIEEE · MIET · MBCS
@@ -12,7 +12,7 @@ I build intelligent systems that read human signals, decide when the evidence is
 | | |
 |---|---|
 | Publications | 80+ peer-reviewed papers |
-| Influence | 4,700+ citations, h-index 38 (Google Scholar, December 2026) |
+| Influence | 4,700+ citations, h-index 39 (Google Scholar, December 2026) |
 | Recognition | World's Top 2% Scientists (Stanford/Elsevier), 2022 to 2025 · UK Global Talent endorsement |
 | Funding | Principal investigator, Royal Society International Exchanges with NSFC (IEC\NSFC\242277) |
 | Editorial | Associate editor: PLOS ONE, Bioengineering, Frontiers in Human Neuroscience, Discover Applied Sciences |
@@ -41,4 +41,4 @@ I build intelligent systems that read human signals, decide when the evidence is
 
 I welcome research collaboration and enquiries from prospective PhD students.
 
-[Email](mailto:m.t.sadiq@essex.ac.uk) · [ORCID](https://orcid.org/0000-0002-7410-5951) · [Google Scholar](https://scholar.google.com/citations?user=yvHzEZYAAAAJ) · [LinkedIn](https://www.linkedin.com/in/muhammad-tariq-sadiq-phd-ceng-fhea-smieee-miet-mbcs-59618913a/)
+[Email](mailto:m.t.sadiq@essex.ac.uk) · [ORCID](https://orcid.org/0000-0002-7410-5951) · [Google Scholar](https://scholar.google.com/citations?user=A3VUvq8AAAAJ) · [LinkedIn](https://www.linkedin.com/in/muhammad-tariq-sadiq-phd-ceng-fhea-smieee-miet-mbcs-59618913a/)
