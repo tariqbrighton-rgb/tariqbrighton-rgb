@@ -1,44 +1,27 @@
-﻿# Dr Muhammad Tariq Sadiq
+# Muhammad Tariq Sadiq
 
 **Lecturer, School of Computer Science and Electronic Engineering, University of Essex**
-PhD · CEng · FHEA · SMIEEE · MIET · MBCS
 
-I build intelligent systems that read human signals, decide when the evidence is good enough to act, and stay reliable when the person, the day or the sensor changes. My main application is brain-computer interfaces for assistive and rehabilitation robots.
+PhD · Chartered Engineer (CEng) · Fellow of Advance HE (FHEA) · Senior Member of IEEE
 
-**15+ years** in university teaching and research across the UK and Pakistan, with a doctorate in control engineering from China.
+I develop intelligent engineering systems and research software across mechatronics, robotics and automation, control, signal processing, machine learning and explainable AI. My academic work includes programme development, laboratory-based engineering education and external examining.
 
-## At a glance
+[Academic portfolio](https://sadiqlab.github.io/) · [University of Essex](https://www.essex.ac.uk/people/SADIQ68505) · [ORCID](https://orcid.org/0000-0002-7410-5951) · [Google Scholar](https://scholar.google.com/citations?user=A3VUvq8AAAAJ)
 
-| | |
-|---|---|
-| Publications | 80+ peer-reviewed papers |
-| Influence | 4,700+ citations, h-index 39 (Google Scholar, December 2026) |
-| Recognition | World's Top 2% Scientists (Stanford/Elsevier), 2022 to 2025 · UK Global Talent endorsement |
-| Funding | Principal investigator, Royal Society International Exchanges with NSFC (IEC\NSFC\242277) |
-| Editorial | Associate editor: PLOS ONE, Bioengineering, Frontiers in Human Neuroscience, Discover Applied Sciences |
+## Selected research software
 
-## Research
+| Work | What you can inspect |
+| --- | --- |
+| [TS-GC-EWD](https://github.com/tariqbrighton-rgb/TS-GC-EWD) | Trial-stable multichannel frequency decomposition, MATLAB and Python examples, JavaScript implementation, fold-level and simulation results, and cross-language checks. [Version 1.1.0 archive](https://doi.org/10.5281/zenodo.25753721) |
+| [TS-GC-EWD demonstration site](https://tariqbrighton-rgb.github.io/tsgcewd/) | Benchmark explorer, causal decoder on recorded data, signal integrity inspector and the 24 Hz resampling case study. [Site source](https://github.com/tariqbrighton-rgb/tsgcewd) |
+| [Open upper-limb rehabilitation EEG dataset](https://doi.org/10.1038/s41597-025-06147-6) | Co-authored data descriptor in *Scientific Data* (2025), supporting reproducible comparison of signal-processing approaches. |
 
-- **Brain-computer interfaces** and motor-imagery EEG
-- **Signal processing** for non-stationary, multichannel signals
-- **Machine learning** that holds up on new people
-- **Robotics and control** for assistance and rehabilitation
+I am the UK principal investigator for the Royal Society–NSFC International Exchanges project IEC\NSFC\242277, a collaboration between the University of Essex and Lanzhou Jiaotong University. For experimental protocols and version boundaries, see the [reproduction guide](https://github.com/tariqbrighton-rgb/TS-GC-EWD/blob/main/docs/04_reproduce.md).
 
-## Code and data
+## Selected peer-reviewed publications
 
-- [**TS-GC-EWD**](https://github.com/tariqbrighton-rgb/TS-GC-EWD): trial-stable graph-coherence empirical wavelet decomposition for motor-imagery EEG (MATLAB and Python). [DOI](https://doi.org/10.5281/zenodo.25753721)
-- [**Project website**](https://tariqbrighton-rgb.github.io/tsgcewd/): UK and China collaboration on motor-intention decoding
-- [**Open EEG dataset for upper-limb rehabilitation**](https://doi.org/10.1038/s41597-025-06147-6) (co-author, *Scientific Data*, 2025)
+- [Motor Imagery BCI Classification Based on Multivariate Variational Mode Decomposition](https://doi.org/10.1109/tetci.2022.3147030), *IEEE Transactions on Emerging Topics in Computational Intelligence* (2022).
+- [Toward the Development of Versatile Brain–Computer Interfaces](https://doi.org/10.1109/tai.2021.3097307), *IEEE Transactions on Artificial Intelligence* (2021).
+- [Exploiting Pretrained CNN Models for an EEG-Based Robust BCI Framework](https://doi.org/10.1016/j.compbiomed.2022.105242), *Computers in Biology and Medicine* (2022).
 
-## Selected publications
-
-- Motor imagery BCI classification based on multivariate variational mode decomposition. *IEEE TETCI*, 2022. [DOI](https://doi.org/10.1109/tetci.2022.3147030)
-- Toward the development of versatile brain-computer interfaces. *IEEE Transactions on AI*, 2021. [DOI](https://doi.org/10.1109/tai.2021.3097307)
-- Exploiting pretrained CNN models for an EEG-based robust BCI framework. *Computers in Biology and Medicine*, 2022. [DOI](https://doi.org/10.1016/j.compbiomed.2022.105242)
-- Exploiting dimensionality reduction and neural network techniques for expert brain-computer interfaces. *Expert Systems with Applications*, 2021. [DOI](https://doi.org/10.1016/j.eswa.2020.114031)
-
-## Work with me
-
-I welcome research collaboration and enquiries from prospective PhD students.
-
-[Email](mailto:m.t.sadiq@essex.ac.uk) · [ORCID](https://orcid.org/0000-0002-7410-5951) · [Google Scholar](https://scholar.google.com/citations?user=A3VUvq8AAAAJ) · [LinkedIn](https://www.linkedin.com/in/muhammad-tariq-sadiq-phd-ceng-fhea-smieee-miet-mbcs-59618913a/)
+For research collaboration, industry projects and doctoral enquiries, contact [m.t.sadiq@essex.ac.uk](mailto:m.t.sadiq@essex.ac.uk).
